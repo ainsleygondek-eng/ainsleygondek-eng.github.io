@@ -22,6 +22,10 @@ a{color:inherit}
 em{font-style:italic}
 .intro-copy{max-width:570px;font-size:1.02rem;color:var(--muted);margin:0 0 30px}
 .hero-links{display:flex;gap:30px;flex-wrap:wrap}
+.social-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+.social-buttons a{display:inline-flex;align-items:center;gap:14px;padding:11px 16px;background:var(--black);color:var(--white);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;transition:background .2s,color .2s}
+.social-buttons a:hover{background:#d8d5cc;color:var(--black)}
+.social-buttons a:focus-visible,.project-visit:focus-visible,.site-nav a:focus-visible,.menu-button:focus-visible{outline:2px solid #777;outline-offset:4px}
 .text-link{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid var(--black);padding-bottom:6px}
 .text-link span{margin-left:10px}
 .hero-image{margin:0;justify-self:end;width:min(100%,410px)}
@@ -32,7 +36,7 @@ em{font-style:italic}
 .marquee div{animation:marquee 28s linear infinite}
 .marquee span{margin:0 18px}
 @keyframes marquee{to{transform:translateX(-35%)}}
-.section{padding:9vw 7vw}
+.section{padding:9vw 7vw;scroll-margin-top:76px}
 .section-label{display:flex;gap:24px;color:var(--muted);margin-bottom:6vw}
 .section-label span:first-child{color:var(--black)}
 .work-header{display:grid;grid-template-columns:1.25fr .75fr;gap:7vw;align-items:end;margin-bottom:5vw}
@@ -46,6 +50,9 @@ h2{font-family:var(--serif);font-size:clamp(2.8rem,5.4vw,6rem);font-weight:500;l
 .project p{max-width:500px;color:var(--muted);margin:0;padding-right:50px}
 .project:hover p{color:#bdbdb7}
 .project-arrow{position:absolute;right:30px;bottom:31px;font-size:1.2rem}
+.project-garden{grid-column:1/-1;min-height:320px}
+.project-visit{width:fit-content;margin-top:24px;padding-bottom:6px;border-bottom:1px solid currentColor;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+.project-visit span{margin-left:12px}
 .dark{background:var(--black);color:var(--white)}
 .dark .section-label,.dark .date{color:#aaa9a2}
 .experience-list{border-top:1px solid rgba(255,255,255,.28)}
